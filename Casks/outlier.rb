@@ -1,6 +1,6 @@
 cask "outlier" do
-  version "1.11.1020"
-  sha256 "a915a922e2b2d37c7cec310d99006f7bd8160280c404ce1be096e8d440782f33"
+  version "1.11.1023"
+  sha256 "dbe51b0166ea9329d0c1dedcf72e6a5de7de4d6f6c8e4ed93bffefa617db4647"
 
   url "https://github.com/Outlier-host/outlier-app-releases/releases/download/v#{version}/Outlier-#{version}-arm64.dmg",
       verified: "github.com/Outlier-host/outlier-app-releases/"
