@@ -7,7 +7,7 @@ There is a [Windows app](https://outlier.host/download/?utm_source=github) too.
 
 Nano and Lite are free, with no account. Pro adds four bigger models, a coding agent and web research on a Mac.
 
-**Outlier Pro: 27% off, only $28.47 until January 31.**
+**Outlier Pro: Only $16.99 until January 31. Then $39.**
 
 The app goes online to download models, check for updates, check a Pro licence and, when you turn it on, search the web.
 
